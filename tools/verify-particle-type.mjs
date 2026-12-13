@@ -7,7 +7,7 @@ try{
  const page=await browser.newPage({viewport:{width:1440,height:1000}});page.on('pageerror',e=>errors.push(e.message));await page.goto(url);await page.locator('.particle-type-canvas').waitFor();await page.evaluate(()=>document.fonts.ready);await mkdir('artifacts/particles',{recursive:true});
  const metrics=()=>page.locator('.hero-title-wrap h1').evaluate(h=>({...h.dataset}));
  check('Headline is composed of many actual pixel particles',Number((await metrics()).particleCount)>500);
- check('Accessible heading preserves the words',await page.getByRole('heading',{level:1}).getAttribute('aria-label').then(s=>s?.includes('Beyond')&&s.includes('known')));
+ check('Accessible heading preserves the words',await page.getByRole('heading',{level:1}).getAttribute('aria-label').then(s=>s?.includes('Find')&&s.includes('matters')));
  check('Original plain ASCII butterfly has no square-cell toggle or grid',await page.evaluate(()=>!document.querySelector('#surface')&&!document.documentElement.dataset.surface));
  check('Typography is locked to Syne with no font switcher',await page.evaluate(()=>!document.querySelector('.type-lab, button[data-type]')&&getComputedStyle(document.querySelector('.hero-title-wrap h1')).fontFamily.includes('Syne')));
  await page.screenshot({path:'artifacts/particles/rest.png',animations:'disabled'});
