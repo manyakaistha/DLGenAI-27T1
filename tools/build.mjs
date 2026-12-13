@@ -1,0 +1,21 @@
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {parse} from 'yaml';
+import {build} from 'vite';
+import {validateContent} from './validate-content.mjs';
+import {standaloneDocument} from './standalone.mjs';
+const content=parse(await readFile('public/content/site.yaml','utf8'));
+validateContent(content);
+await writeFile('public/content/site.json',JSON.stringify(content));
+await build({base:'./',build:{outDir:'dist'}});
+// Self-contained local snapshot: no server or API is needed to view it.
+const index=(await readFile('dist/index.html','utf8')).replace('name="content-mode" content="local"','name="content-mode" content="static"');
+await writeFile('dist/index.html',index);
+await writeFile('dist/.nojekyll','');
+const jsPath=index.match(/src="([^"]+\.js)"/)[1];
+const cssPath=index.match(/href="([^"]+\.css)"/)[1];
+const js=await readFile('dist/'+jsPath,'utf8');
+const css=await readFile('dist/'+cssPath,'utf8');
+await mkdir('demos',{recursive:true});
+const html=standaloneDocument({index,css,js,content,theme:'obsidian',icon:await readFile('assets/icon.svg','utf8')});
+await writeFile('demos/flux.html',html);
+console.log('Built dist/ and standalone demos/flux.html.');

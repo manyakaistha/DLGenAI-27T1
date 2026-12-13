@@ -1,0 +1,6 @@
+node_modules/
+dist/
+demos/
+artifacts/
+research/
+.DS_Store

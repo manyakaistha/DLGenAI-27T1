@@ -1,0 +1,364 @@
+site:
+  name: DLGenAI
+  term: 27T1
+  institution: IIT Madras · BS in Data Science and Applications
+  title: Deep Learning & Generative AI
+  tagline: Small steps. Deep possibilities.
+  description: Your space to explore, experiment, and build. Find every milestone,
+    guideline, and learning resource for your project, all in one place.
+  status: Term details coming soon
+  copyright: Made for curious minds. Built for what comes next.
+navigation:
+  - id: home
+    label: Overview
+  - id: milestones
+    label: Milestones
+  - id: guidelines
+    label: Guidelines
+  - id: resources
+    label: Resources
+  - id: course
+    label: Course essentials
+  - id: faq
+    label: FAQ
+announcements:
+  - id: welcome
+    title: A new term. A fresh start.
+    body: Welcome to 27T1. Five milestones are planned. Project details, submission
+      links, and deadlines will be published here once confirmed.
+    date: ""
+    history: []
+  - id: deadlines
+    title: Deadlines are on their way
+    body: No 27T1 deadlines have been announced. Check this space for the confirmed
+      schedule.
+    date: ""
+    history: []
+milestones:
+  - id: m1
+    title: Milestone 1
+    summary: The first chapter of your project. Scope, deliverables, and assessment
+      details will be announced.
+    status: upcoming
+    due: ""
+    history: []
+  - id: m2
+    title: Milestone 2
+    summary: Your next step, with details and resources to follow.
+    status: upcoming
+    due: ""
+    history: []
+  - id: m3
+    title: Milestone 3
+    summary: Keep building. The requirements for this stage are being prepared.
+    status: upcoming
+    due: ""
+    history: []
+  - id: m4
+    title: Milestone 4
+    summary: Bring your work together. Deliverables will be shared here.
+    status: upcoming
+    due: ""
+    history: []
+  - id: m5
+    title: Milestone 5
+    summary: The final milestone. Submission and assessment details are coming soon.
+    status: upcoming
+    due: ""
+    history: []
+resources:
+  - id: competition
+    title: Kaggle competition
+    description: Competition access and details for 27T1 will be shared here.
+    category: Project setup
+    url: ""
+    history: []
+  - id: registration-form
+    title: Registration form
+    description: Submit your project setup details after completing registration.
+    category: Forms
+    url: ""
+    history: []
+  - id: report-form
+    title: Report submission form
+    description: Submit your technical report using the confirmed course form.
+    category: Forms
+    url: ""
+    history: []
+  - id: deployment-form
+    title: Deployment form
+    description: Share an optional deployment using the confirmed course form.
+    category: Forms
+    url: ""
+    history: []
+  - id: orientation
+    title: Orientation recording
+    description: The 27T1 orientation recording will be linked here when available.
+    category: Orientation
+    url: ""
+    history: []
+  - id: registration-slides
+    title: Registration walkthrough slides
+    description: Setup instructions for the course project.
+    category: Project setup
+    url: ""
+    history: []
+  - id: repo-template
+    title: Repository template and guide
+    description: Recommended structure and setup guidance for your private project
+      repository.
+    category: Project setup
+    url: ""
+    history: []
+  - id: report-template
+    title: Report template
+    description: A report structure for documenting your project.
+    category: Project writing
+    url: ""
+    history: []
+  - id: evaluation-policy
+    title: Evaluation policy
+    description: The applicable evaluation policy will be linked when confirmed for 27T1.
+    category: Evaluation
+    url: ""
+    history: []
+course:
+  overview:
+    title: Project overview
+    description: This individual project gives you hands-on experience in end-to-end
+      machine learning workflows, from dataset handling and model training
+      through evaluation, deployment, and reporting.
+    items:
+      - Use GitHub to organize project code and materials.
+      - Use Kaggle for competition-style inference and benchmarking.
+      - Track experiments and metrics with Weights & Biases (W&B).
+      - "Optional bonus: deploy a final model or app. Hugging Face, Streamlit,
+        or Flask are examples."
+      - Create Kaggle, GitHub, W&B, and Hugging Face accounts before starting;
+        Hugging Face is needed only for deployment.
+      - Project duration and release date are pending confirmation.
+  registration:
+    title: Registration and setup
+    description: This is an individual project. Complete the setup steps and submit
+      Form 1; links and term-specific identifiers will be added when confirmed.
+    steps:
+      - title: Kaggle competition setup
+        body: Join the 27T1 competition, then create a notebook from its Code tab. Keep
+          the notebook private and grant the course competition administrator
+          view access once the account is confirmed.
+        items:
+          - "Notebook name format: DL-YourRollNo-notebook-[term code]; the 27T1
+            suffix is pending confirmation."
+          - Make at least one baseline submission; a simple dummy model is
+            acceptable for the setup check.
+          - Training can be done separately in Kaggle or Colab. Upload trained
+            models to Kaggle Hub and import them into the inference notebook for
+            submissions.
+      - title: GitHub repository setup
+        body: Create a private project repository and grant instructor access using the
+          confirmed course process.
+        items:
+          - Add a README.md with a tentative project title, your name and ID,
+            and an initially empty folder structure.
+          - Suggested folders include scripts, notebooks, and data.
+          - Add project code and notebooks as work progresses.
+      - title: Weights & Biases setup
+        body: Create a W&B project for experiment tracking.
+        items:
+          - "Project name format: YourRollNo-[term code]; the 27T1 suffix is
+            pending confirmation."
+      - title: Submit Form 1
+        body: After completing Kaggle, GitHub, and W&B setup, submit the registration
+          form with your Kaggle username, private GitHub repository link, and
+          W&B project URL.
+        items:
+          - The 27T1 registration form and its deadline will appear in Resources
+            when confirmed.
+    eligibility:
+      title: Evaluation and viva eligibility
+      body: The published course setup policy requires Kaggle, GitHub, and W&B setup,
+        Form 1 submission, and at least two milestone submissions for evaluation
+        or viva eligibility. Confirmation of this policy for 27T1 is pending.
+    training_note: You may train in Kaggle or Colab, then upload trained models to
+      Kaggle Hub and import them into your inference notebook for submission.
+  grading:
+    title: Grading and evaluation
+    description: The published course structure below is provided for planning; its
+      applicability and weights for 27T1 are pending confirmation.
+    confirmation_note: Published course structure; 27T1 confirmation pending.
+    components:
+      - id: kaggle-performance
+        label: Kaggle Performance (KP)
+        marks: 30
+        examiner: Automatic leaderboard evaluation
+        description: Based on relative best performance on the Kaggle leaderboard. Any
+          cutoff score is pending confirmation.
+      - id: code-quality
+        label: Notebook and Code Quality (C)
+        marks: 5
+        examiner: L1 examiner
+        description: Code readability, modularity, documentation, and reproducibility,
+          including requirements.txt or environment.yaml.
+      - id: report
+        label: Report (R)
+        marks: 15
+        examiner: L2 examiner
+        description: Concise technical report, published guidance maximum 5–6 pages,
+          covering problem statement, methodology, model architecture, training
+          details, evaluation, error analysis, and insights. 27T1 page limit and
+          format are pending confirmation.
+      - id: viva
+        label: Viva (V)
+        marks: 40
+        examiner: L2 examiner
+        description: Individual understanding of model design, deep learning and
+          generative AI concepts, justification of choices, and ability to
+          extend or critique the solution.
+      - id: milestones
+        label: Milestones (M)
+        marks: 10
+        examiner: Automatic checks and TA verification
+        description: Published examples include registration, initial training or
+          fine-tuning code, improved inference notebook, report, and final
+          submission. 27T1 milestone assessment details are pending
+          confirmation.
+      - id: deployment-bonus
+        label: "Bonus: Deployment"
+        marks: 5
+        examiner: Automatic checks and TA verification
+        description: Optional deployment of the model or app, assessed for usability and
+          stability. Published structure lists this as an additional five marks;
+          27T1 confirmation pending.
+    report:
+      title: Report structure
+      items:
+        - State the problem and describe the methodology.
+        - Explain the model architecture and training details.
+        - Present evaluation, error analysis, and insights.
+        - The published course guidance gives a maximum of 5–6 pages; confirm
+          the 27T1 limit and template when announced.
+    deadlines:
+      description: Deadline rules, score cutoffs, and viva windows for 27T1 have not
+        been announced. The published course structure includes regular and
+        late/extended deadlines; dates from other terms do not apply here.
+    forms:
+      - id: form-1
+        title: Form 1 · Registration
+        purpose: Submit Kaggle username, private GitHub repository link, and W&B project
+          URL after setup.
+        resource_id: registration-form
+      - id: form-2
+        title: Form 2 · Report submission
+        purpose: Submit the technical report using the 27T1 process when announced.
+        resource_id: report-form
+      - id: form-3
+        title: Form 3 · Deployment link
+        purpose: Share an optional deployment using the 27T1 process when announced.
+        resource_id: deployment-form
+  viva:
+    title: Viva preparation
+    description: The published course structure describes two levels of review.
+      Format and scheduling for 27T1 are pending confirmation.
+    window: ""
+    levels:
+      - title: L1 examiner
+        body: Reviews notebook and code quality.
+        items:
+          - Be ready to explain code readability, modularity, and documentation.
+          - Demonstrate reproducibility of the GitHub repository or notebook,
+            including environment requirements.
+      - title: L2 examiner
+        body: Reviews the report and conducts the viva.
+        items:
+          - Explain model design and architecture choices.
+          - Discuss the deep learning and generative AI concepts used.
+          - Justify choices against alternatives.
+          - Be ready to extend or critique your solution.
+    checklist:
+      - Re-read your report and be prepared to justify specific code and
+        reported results.
+      - Re-run your notebook end to end before the viva.
+      - Complete both viva levels within the confirmed term schedule.
+  guidelines:
+    title: Project guidelines
+    description: Practical expectations drawn from the published course
+      instructions; 27T1-specific requirements and links will be added when
+      confirmed.
+    sections:
+      - title: Work independently
+        body: This is an individual project. Each student registers and submits
+          separately.
+        items:
+          - Keep your project repository private and provide instructor access
+            through the confirmed process.
+      - title: Keep work reproducible
+        body: Organize code and notebooks so your work can be reviewed and rerun.
+        items:
+          - Document dependencies in requirements.txt or environment.yaml.
+          - Record experiments and metrics in W&B.
+      - title: Build a baseline, then improve
+        body: Begin with a working baseline submission and develop the solution through
+          project milestones.
+        items:
+          - Training may happen in Kaggle or Colab.
+          - For inference submissions, upload trained models to Kaggle Hub and
+            import them into the notebook.
+      - title: Prepare to explain your work
+        body: The published viva process expects students to explain, justify, extend,
+          and critique their own solutions.
+        items:
+          - Keep the report aligned with the code and results.
+          - Re-run the notebook before review.
+      - title: Use the confirmed evaluation policy
+        body: The current evaluation policy takes precedence over this handbook. The
+          27T1 policy will be published in Resources when confirmed.
+        items: []
+faqs:
+  - id: individual
+    question: Is this a group or individual project?
+    answer: It is an individual project. Every student registers and submits
+      separately.
+    route: course/overview
+  - id: accounts
+    question: What accounts do I need before starting?
+    answer: Kaggle, GitHub, and Weights & Biases. Hugging Face is needed only if you
+      attempt the optional deployment bonus.
+    route: course/registration
+  - id: training
+    question: Where can I train my model?
+    answer: You may train in Kaggle or Colab, then upload trained models to Kaggle
+      Hub and import them into your inference notebook when submitting.
+    route: course/registration
+  - id: eligibility
+    question: What setup is required for evaluation or viva eligibility?
+    answer: The published course structure calls for Kaggle, GitHub, and W&B setup,
+      at least two milestone submissions, and Form 1. Confirmation for 27T1 is
+      pending.
+    route: course/registration
+  - id: score
+    question: How is the final score calculated?
+    answer: Published course weights are 30 marks Kaggle Performance, 5 Code
+      Quality, 15 Report, 40 Viva, and 10 Milestones, with an optional 5-mark
+      deployment bonus. This is published course structure; 27T1 confirmation
+      pending.
+    route: course/grading
+  - id: policy
+    question: Where can I find the applicable evaluation policy?
+    answer: The 27T1 evaluation policy link will be added here once confirmed.
+    route: resources
+  - id: contact
+    question: I have a question not answered here. Who do I ask?
+    answer: Use the course's official communication channel, such as its email or
+      forum.
+    route: faq
+  - id: schedule
+    question: When will the milestone deadlines be available?
+    answer: The 27T1 schedule has not been announced. Confirmed dates and
+      requirements will be posted here.
+    route: milestones
+design:
+  studies:
+    - id: flux
+      headline:
+        - Beyond
+        - what’s known.
